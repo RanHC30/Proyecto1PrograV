@@ -1,0 +1,12 @@
+﻿#divLogin {
+    max-width: 700px;
+    max-height: 700px;
+    background-color: #ac3131;
+    padding: 20px;
+    text-align: center;
+    align-content: center;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px #000000;
+}
+

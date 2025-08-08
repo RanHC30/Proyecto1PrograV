@@ -1,0 +1,72 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h4>My Band Tour</h4>
+<br />
+<br />
+
+<h2>¡Bienvenido Administrador!</h2>
+<br />
+<br />
+<button id="btnConsultar" onclick="ProcesarConsulta();">Consultar Conciertos</button>
+<br />
+<br />
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Nombre del Artista</th>
+            <th>Género</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>País</th>
+            <th>Localización</th>
+        </tr>
+    </thead>
+    <tbody id="bodyTabla">
+    </tbody>
+</table>
+
+
+
+<br />
+<br />
+
+<div id="divCrear">
+    <h4>Crear un Concierto:</h4>
+    <br />
+    <input type="text" id="txtNombreArtista" placeholder="Digite el nombre del grupo o artista" />
+    <br />
+    <br />
+    <input type="text" id="txtGenero" placeholder="Digite el Género musical" />
+    <br />
+    <br />
+    <input type="date" id="txtFecha" placeholder="Digite la fecha" />
+    <br />
+    <br />
+    <input type="time" id="txtHora" placeholder="Digite la hora" />
+    <br />
+    <br />
+    <input type="text" id="txtPais" placeholder="Digite el país donde se realizará el concierto" />
+    <br />
+    <br />
+    <input type="text" id="txtLocalizacion" placeholder="Digite la localización del concierto" />
+    <br />
+    <br />
+    <button id="btnCrear" onclick="ProcesarCreacion();">Crear Concierto</button>
+    <button id="btnLimpiar" onclick="limpiarFormulario();">Limpiar Formulario</button>
+
+
+</div>
+<br />
+<br />
+<br />
+
+
+
+<br />
+<button id="btnCerrarSesion" onclick="CerrarSesion();">Cerrar Sesión</button>
+<br />

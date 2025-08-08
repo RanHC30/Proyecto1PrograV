@@ -1,0 +1,31 @@
+﻿
+@{
+    ViewBag.Title = "Inicio";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h4>¡Bienvenido!</h4>
+
+
+<br/>
+<br/>
+
+
+<h4>Proximos Conciertos:</h4>
+<button id="btnConsultar" onclick="ProcesarConsulta();">¡Buscá el tuyo!</button>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Nombre del Artista</th>
+            <th>Género</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>País</th>
+            <th>Localización</th>
+        </tr>
+    </thead>
+    <tbody id="bodyTabla">
+    </tbody>
+</table>
+
